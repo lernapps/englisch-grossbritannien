@@ -36,9 +36,6 @@ blocks:
             correct: false
             info: Die station liegt im Osten an der Mill Lane. Sie ist weit von der school entfernt.
         explanation: Auf dem Plan liegen die school und die library an der High Street auf zwei Seiten, genau einander gegenüber.
-        links:
-          - title: Lernlandkarte Englisch · Stadt und Wegbeschreibung
-            url: https://lernapps.net/apps/map/englisch/c/stadt-wegbeschreibung/
       - type: text
         text: "**Das kannst du danach:** Du nennst Orte auf dem Plan und beschreibst einen einfachen Weg: abbiegen, geradeaus gehen und sagen, wo das Ziel liegt. Du kennst die Präpositionen des Ortes und den Imperativ schon aus früheren Kapiteln."
   - type: section
@@ -93,9 +90,6 @@ blocks:
             right: the clothes shop
         explanation: library ist die Bücherei, station der Bahnhof, supermarket der Supermarkt und clothes shop der Kleidungsladen.
         hint: Suche die Orte auf dem Plan. Die Namen stehen dort.
-        links:
-          - title: Lernlandkarte Englisch · Stadt und Wegbeschreibung
-            url: https://lernapps.net/apps/map/englisch/c/stadt-wegbeschreibung/
       - type: language-task
         id: wege-lage
         languages: { source: de, target: en }
@@ -166,18 +160,12 @@ blocks:
         items: [Turn, left, into, Church, Road]
         explanation: Der Befehl beginnt mit dem Verb. Danach kommt die Richtung und zuletzt into mit dem Namen der Straße.
         hint: Ein Befehl beginnt mit dem Verb. Die Richtung steht vor into.
-        links:
-          - title: Lernlandkarte Englisch · Stadt und Wegbeschreibung
-            url: https://lernapps.net/apps/map/englisch/c/stadt-wegbeschreibung/
       - type: true-false
         id: wege-gegenueber
         text: "Peter sagt: „The supermarket is opposite the bakery.“ Stimmt der Satz für den Plan von Millbrook?"
         answer: false
         hint: Suche zuerst die bakery auf dem Plan und schau, was auf der anderen Seite der High Street liegt.
         explanation: Genau gegenüber der bakery liegt der Kleidungsladen (clothes shop). Der supermarket liegt weiter rechts, nur schräg gegenüber.
-        links:
-          - title: Lernlandkarte Englisch · Stadt und Wegbeschreibung
-            url: https://lernapps.net/apps/map/englisch/c/stadt-wegbeschreibung/
       - type: language-task
         id: wege-schreiben
         languages: { source: de, target: en }

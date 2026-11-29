@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: The ist richtig, aber die Zahl braucht die Endung -th, also eighth.
         explanation: Bei Königen und Königinnen sagt man the und die Ordnungszahl, zum Beispiel Henry the Eighth.
-        links:
-          - title: Lernlandkarte Englisch · Henry VIII und Elizabeth I
-            url: https://lernapps.net/apps/map/englisch/c/tudors/
       - type: text
         text: "**Das kannst du danach:** Du liest ein Gespräch über zwei Herrscher, beschreibst, was sich in England änderte und wie lange sie regierten, und sagst Jahreszahlen und Daten auf Englisch."
   - type: section
@@ -88,18 +85,12 @@ blocks:
             correct: false
             info: Der erste normannische König war William der Eroberer, schon 1066.
         explanation: Henry VIII ist für seine sechs Ehen bekannt und dafür, dass er mit der römisch-katholischen Kirche brach.
-        links:
-          - title: Lernlandkarte Englisch · Henry VIII und Elizabeth I
-            url: https://lernapps.net/apps/map/englisch/c/tudors/
       - type: true-false
         id: tud-vorher
         text: Henry VIII wurde König, bevor Elizabeth I Königin wurde. Stimmt das?
         answer: true
         hint: Vergleiche die Jahre in Zeile 4 und Zeile 8.
         explanation: Henry VIII wurde 1509 König, Elizabeth I erst 1558 Königin.
-        links:
-          - title: Lernlandkarte Englisch · Henry VIII und Elizabeth I
-            url: https://lernapps.net/apps/map/englisch/c/tudors/
       - type: single-choice
         id: tud-zeile
         text: In welcher Zeile steht der Name der Zeit, die nach Elizabeth I benannt ist?
@@ -114,9 +105,6 @@ blocks:
             correct: true
             info: In Zeile 12 nennt die Führung die Elizabethan era.
         explanation: Die Antwort auf Sophies Frage nach einer Zeit, die nach Elizabeth benannt ist, steht in Zeile 12.
-        links:
-          - title: Lernlandkarte Englisch · Henry VIII und Elizabeth I
-            url: https://lernapps.net/apps/map/englisch/c/tudors/
       - type: language-task
         id: tud-luecke
         languages: { source: de, target: en }
@@ -173,9 +161,6 @@ blocks:
           - Elizabeth's time as queen ended.
         explanation: Henry VIII wurde 1509 König und starb 1547. Elizabeth I wurde 1558 Königin, ihre Regierungszeit endete 1603.
         hint: Beide Herrscher haben ein Anfangsjahr und ein Endjahr. Henry kommt zuerst.
-        links:
-          - title: Lernlandkarte Englisch · Henry VIII und Elizabeth I
-            url: https://lernapps.net/apps/map/englisch/c/tudors/
   - type: section
     id: anwenden
     title: Selbst sprechen und schreiben

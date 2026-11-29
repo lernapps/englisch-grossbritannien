@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: wohnen heißt live. Der Satz sagt, dass die Römer irgendwohin kamen.
         explanation: came ist die Vergangenheitsform von come. Mr Hill erzählt, was vor langer Zeit geschah.
-        links:
-          - title: Lernlandkarte Englisch · Die Römer in Britannien
-            url: https://lernapps.net/apps/map/englisch/c/roemer-in-britannien/
       - type: text
         text: "**Das kannst du danach:** Du erzählst, was die Römer in Britannien zurückließen, zum Beispiel in London, im Norden Englands und in Bath. Dafür brauchst du vier Verben in der Vergangenheit."
   - type: section
@@ -93,9 +90,6 @@ blocks:
             right: römische Bäder in Bath
         explanation: Londinium war die römische Stadt, aus der London wurde. Hadrian’s Wall ist eine Steinmauer im Norden Englands. Die Roman Baths sind in Bath.
         hint: Schau auf die Karte. Zu jedem Namen gehört ein Ort.
-        links:
-          - title: Lernlandkarte Englisch · Die Römer in Britannien
-            url: https://lernapps.net/apps/map/englisch/c/roemer-in-britannien/
       - type: single-choice
         id: roemer-zeitstrahl
         text: Denke an den Zeitstrahl. Was geschah zuerst?
@@ -110,9 +104,6 @@ blocks:
             correct: false
             info: Die Marke 122 steht ganz rechts. Sie ist die späteste.
         explanation: Auf einem Zeitstrahl steht das Früheste links und das Späteste rechts. Ganz links steht 43.
-        links:
-          - title: Lernlandkarte Englisch · Die Römer in Britannien
-            url: https://lernapps.net/apps/map/englisch/c/roemer-in-britannien/
       - type: language-task
         id: roemer-formen
         languages: { source: de, target: en }
@@ -159,9 +150,6 @@ blocks:
         answer: false
         hint: Wo liegt Wales, und wo liegt die Mauer? Schau auf die Karte. border heißt Grenze.
         explanation: Hadrian’s Wall liegt im Norden Englands. Wales liegt im Westen und hat mit der Mauer nichts zu tun.
-        links:
-          - title: Lernlandkarte Englisch · Die Römer in Britannien
-            url: https://lernapps.net/apps/map/englisch/c/roemer-in-britannien/
       - type: language-task
         id: roemer-schreiben
         languages: { source: de, target: en }

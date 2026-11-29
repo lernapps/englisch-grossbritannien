@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: Nach dem Vergleich steht than, nicht as.
         explanation: Kurzes Adjektiv plus -er, danach than.
-        links:
-          - title: Lernlandkarte Englisch · London heute
-            url: https://lernapps.net/apps/map/englisch/c/london-heute/
       - type: text
         text: "**Das kannst du danach:** Du liest einen Blogeintrag über London, findest Aussagen mit der Zeilenzahl und beschreibst selbst einen Tag in einer Großstadt."
   - type: section
@@ -94,18 +91,12 @@ blocks:
             correct: false
             info: Die Straßen sind laut, aber Sophie schreibt in Zeile 9, dass London ein toller Ort für die Klassenfahrt ist.
         explanation: Sophie beschreibt ihre Eindrücke und findet London gut.
-        links:
-          - title: Lernlandkarte Englisch · London heute
-            url: https://lernapps.net/apps/map/englisch/c/london-heute/
       - type: true-false
         id: heute-buero
         text: "Sophie schreibt, wie viele Büros es in London gibt. Stimmt das?"
         answer: false
         hint: Lies noch einmal, was Sophie über die Büros sagt und was sie nicht weiß.
         explanation: Sophie sieht viele Büros am Fluss. Eine Zahl kennt sie nicht und nennt sie darum auch nicht.
-        links:
-          - title: Lernlandkarte Englisch · London heute
-            url: https://lernapps.net/apps/map/englisch/c/london-heute/
       - type: single-choice
         id: heute-zeile
         text: In welcher Zeile steht, welche Sprachen man im UK spricht?
@@ -120,9 +111,6 @@ blocks:
             correct: false
             info: In Zeile 8 geht es um Theater und das British Museum.
         explanation: Die Sprachen stehen in Zeile 6.
-        links:
-          - title: Lernlandkarte Englisch · London heute
-            url: https://lernapps.net/apps/map/englisch/c/london-heute/
       - type: language-task
         id: heute-belegen
         languages: { source: de, target: en }

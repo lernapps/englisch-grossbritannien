@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: Ein Jahr mit zwei Teilen heißt zum Beispiel ten sixty-six. hundred steht nur bei glatten Jahren wie nineteen hundred.
         explanation: Jahreszahlen mit vier Ziffern sagt man in zwei Zahlen, zuerst die ersten zwei Ziffern, dann die letzten zwei.
-        links:
-          - title: Lernlandkarte Englisch · 1066 und die Normannen
-            url: https://lernapps.net/apps/map/englisch/c/normannen-1066/
       - type: text
         text: "**Das kannst du danach:** Du liest die Tafel, erklärst, was 1066 bei Hastings geschah, und sagst, wie die Normannen die englische Sprache veränderten."
   - type: section
@@ -84,9 +81,6 @@ blocks:
             correct: false
             info: Die Römer kamen viel früher nach Britannien. Bei Hastings kämpften Normannen und Engländer.
         explanation: Die Normannen siegten bei Hastings. Danach war William der erste normannische König von England.
-        links:
-          - title: Lernlandkarte Englisch · 1066 und die Normannen
-            url: https://lernapps.net/apps/map/englisch/c/normannen-1066/
       - type: single-choice
         id: nor-zeile
         text: In welcher Zeile steht, wo der Tower of London liegt?
@@ -104,9 +98,6 @@ blocks:
             correct: false
             info: In Zeile 9 geht es um die Sprache Middle English.
         explanation: Zeile 6 nennt die Burg und ihre Lage an der Themse.
-        links:
-          - title: Lernlandkarte Englisch · 1066 und die Normannen
-            url: https://lernapps.net/apps/map/englisch/c/normannen-1066/
       - type: language-task
         id: nor-luecke
         languages: { source: de, target: en }
@@ -163,9 +154,6 @@ blocks:
           - The time of Middle English ended.
         explanation: Zuerst kam die Schlacht im Oktober 1066, dann gegen Ende von 1066 die Gründung des Tower, um 1078 der White Tower. Middle English wurde bis zum späten fünfzehnten Jahrhundert gesprochen, das Ende kam also zuletzt.
         hint: Vergleiche die Jahre auf der Tafel. Die Burg wurde nach dem Sieg gegründet.
-        links:
-          - title: Lernlandkarte Englisch · 1066 und die Normannen
-            url: https://lernapps.net/apps/map/englisch/c/normannen-1066/
   - type: section
     id: anwenden
     title: Selbst sprechen und schreiben

@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Park heißt park. river ist ein Fluss mit Wasser.
         explanation: River heißt Fluss. Mr Hill sagt, dass die Klasse am Fluss entlang geht.
-        links:
-          - title: Lernlandkarte Englisch · Sehenswürdigkeiten in London
-            url: https://lernapps.net/apps/map/englisch/c/london-sehenswuerdigkeiten/
       - type: text
         text: "**Das kannst du danach:** Du nennst wichtige Orte in London und beschreibst sie in einfachen Sätzen: Was ist es, wo liegt es und was kannst du dort tun?"
   - type: section
@@ -87,9 +84,6 @@ blocks:
             right: Big Ben
         explanation: Die Brücke mit den zwei Türmen ist die Tower Bridge. Das Riesenrad ist das London Eye. Das Museum in Bloomsbury ist das British Museum. Die große Glocke gehört zu Big Ben.
         hint: Denke an die Karte. Ein Wort in jedem Satz verrät den Ort (bridge, wheel, museum, bell).
-        links:
-          - title: Lernlandkarte Englisch · Sehenswürdigkeiten in London
-            url: https://lernapps.net/apps/map/englisch/c/london-sehenswuerdigkeiten/
       - type: language-task
         id: lon-karte
         languages: { source: de, target: en }
@@ -143,18 +137,12 @@ blocks:
             correct: false
             info: Eine Brücke heißt bridge. Big Ben ist eine Glocke und ein Spitzname.
         explanation: Big Ben ist der Spitzname der großen Glocke und, im weiteren Sinn, des Uhrturms. Der Turm selbst heißt heute Elizabeth Tower.
-        links:
-          - title: Lernlandkarte Englisch · Sehenswürdigkeiten in London
-            url: https://lernapps.net/apps/map/englisch/c/london-sehenswuerdigkeiten/
       - type: ordering
         id: lon-ordnen
         text: Bringe die Wörter in die richtige Reihenfolge, so dass ein Satz entsteht.
         items: [It, is, a, bridge, over, the, River, Thames]
         explanation: Zuerst kommt It is a, dann das Nomen bridge und zuletzt der Ort over the River Thames.
         hint: Der Satz beginnt mit It. Nach is steht a und dann das Nomen.
-        links:
-          - title: Lernlandkarte Englisch · Sehenswürdigkeiten in London
-            url: https://lernapps.net/apps/map/englisch/c/london-sehenswuerdigkeiten/
       - type: language-task
         id: lon-form
         languages: { source: de, target: en }

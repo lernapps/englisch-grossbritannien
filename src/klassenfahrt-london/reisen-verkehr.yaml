@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: on train ist ohne Artikel nicht richtig. Wer im Zug sitzt, sagt on the train. Für „mit dem Zug“ brauchst du by.
         explanation: Für Verkehrsmittel steht by und das Verkehrsmittel ohne Artikel.
-        links:
-          - title: Lernlandkarte Englisch · Reisen und Verkehr
-            url: https://lernapps.net/apps/map/englisch/c/reisen-verkehr/
       - type: text
         text: "**Das kannst du danach:** Du liest einen Chat und ein Gespräch am Schalter, nennst Verkehrsmittel und kaufst auf Englisch eine Fahrkarte. Die Uhrzeit kennst du von der Seite davor."
   - type: section
@@ -112,18 +109,12 @@ blocks:
             correct: false
             info: Das ist die Zeit, zu der sich die Klasse am Bahnhof trifft.
         explanation: Abfahrt um ten past eight, Ankunft zwei Stunden später um ten past ten.
-        links:
-          - title: Lernlandkarte Englisch · Reisen und Verkehr
-            url: https://lernapps.net/apps/map/englisch/c/reisen-verkehr/
       - type: true-false
         id: reisen-tickets
         text: "Die Klasse kauft die Tageskarten für die Tube schon in Millbrook. Stimmt das?"
         answer: false
         hint: Lies noch einmal, was Mr Hill über die Tickets sagt.
         explanation: Mr Hill hat nur die Gruppenfahrkarte für die Fahrt nach London. Die Karte für die Heimfahrt und die Tageskarten kauft die Klasse in London.
-        links:
-          - title: Lernlandkarte Englisch · Reisen und Verkehr
-            url: https://lernapps.net/apps/map/englisch/c/reisen-verkehr/
       - type: matching
         id: reisen-fragen
         text: Was will die Person wissen? Ordne zu.
@@ -136,9 +127,6 @@ blocks:
             right: ob man am Fenster sitzen darf
         explanation: Die Fragen stehen im Chat. Do we need fragt nach der Notwendigkeit, How long nach der Dauer und Can I nach der Erlaubnis.
         hint: Achte auf das erste Wort der Frage.
-        links:
-          - title: Lernlandkarte Englisch · Reisen und Verkehr
-            url: https://lernapps.net/apps/map/englisch/c/reisen-verkehr/
       - type: single-choice
         id: reisen-zeile
         text: In welcher Zeile des Chats steht, dass die Fahrt etwa zwei Stunden dauert?
@@ -156,9 +144,6 @@ blocks:
             correct: false
             info: In Zeile 7 sagt Mr Hill, dass die Klasse nicht zu spät kommen soll.
         explanation: Die Antwort auf Ellies Frage nach der Dauer steht in Zeile 5.
-        links:
-          - title: Lernlandkarte Englisch · Reisen und Verkehr
-            url: https://lernapps.net/apps/map/englisch/c/reisen-verkehr/
       - type: language-task
         id: reisen-by
         languages: { source: de, target: en }
@@ -204,9 +189,6 @@ blocks:
             correct: false
             info: Auf der Karte steht Platform 6, nicht 2.
         explanation: Die Karte nennt Fairfield als Start, Millbrook als Ziel und Single als Art.
-        links:
-          - title: Lernlandkarte Englisch · Reisen und Verkehr
-            url: https://lernapps.net/apps/map/englisch/c/reisen-verkehr/
       - type: language-task
         id: reisen-schalter
         languages: { source: de, target: en }

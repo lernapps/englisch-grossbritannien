@@ -24,9 +24,6 @@ blocks:
             correct: false
             info: Das ist eine Beobachtung. I saw sagt, was jemand selbst gesehen hat.
         explanation: Wörter wie all oder always stehen oft in Verallgemeinerungen. Eine Beobachtung sagt, was du selbst gesehen hast.
-        links:
-          - title: Lernlandkarte Englisch · Klischees und Vorurteile
-            url: https://lernapps.net/apps/map/englisch/c/stereotype/
       - type: text
         text: "**Das kannst du danach:** Du liest den Chat der Klasse, trennst Beobachtung, Verallgemeinerung und Vorurteil und sagst genauer, wie viele Menschen etwas tun und wie oft."
   - type: section
@@ -87,9 +84,6 @@ blocks:
             correct: false
             info: Ellie sieht Menschen mit Tee. nie ist wieder eine Verallgemeinerung und stimmt hier nicht.
         explanation: Eine Beobachtung wie „I saw people with tea and people with coffee“ zeigt, dass die Gruppe nicht gleich ist.
-        links:
-          - title: Lernlandkarte Englisch · Klischees und Vorurteile
-            url: https://lernapps.net/apps/map/englisch/c/stereotype/
       - type: single-choice
         id: stereo-zeile
         text: In welcher Zeile sagt jemand, dass er selbst die Sonne gesehen hat?
@@ -107,9 +101,6 @@ blocks:
             correct: false
             info: Zeile 14 ist Peters Frage „How do you know?“.
         explanation: Amir belegt in Zeile 6 mit „I saw“, dass es nicht immer regnet.
-        links:
-          - title: Lernlandkarte Englisch · Klischees und Vorurteile
-            url: https://lernapps.net/apps/map/englisch/c/stereotype/
       - type: matching
         id: stereo-arten
         text: Ordne zu, was für eine Aussage es ist.
@@ -122,9 +113,6 @@ blocks:
             right: Vorurteil
         explanation: Eine Beobachtung sagt, was du gesehen hast. Eine Verallgemeinerung nennt alle oder immer. Ein Vorurteil urteilt, ohne zu prüfen.
         hint: Frage dich, ob die Person selbst etwas gesehen oder geprüft hat.
-        links:
-          - title: Lernlandkarte Englisch · Klischees und Vorurteile
-            url: https://lernapps.net/apps/map/englisch/c/stereotype/
       - type: language-task
         id: stereo-mengen
         languages: { source: de, target: en }
