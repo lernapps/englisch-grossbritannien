@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Hier sind die Orte vertauscht. In Ellies Satz steht London vor than, und London ist das größere.
         explanation: "„London is bigger than Millbrook“ heißt „London ist größer als Millbrook“."
-        links:
-          - title: Lernlandkarte Englisch · Stadt und Land vergleichen
-            url: https://lernapps.net/apps/map/englisch/c/stadt-land-uk/
       - type: text
         text: "**Das kannst du danach:** Du vergleichst das Leben in einer Großstadt und auf dem Land. Du benutzt than, as … as und not as … as und machst keine typischen Fehler wie more busy."
   - type: section
@@ -75,9 +72,6 @@ blocks:
             right: cheap
         explanation: Ein voller Bus ist crowded, eine laute Straße ist noisy, ein Mantel für viel Geld ist expensive und ein Eis für wenig Geld ist cheap.
         hint: Überlege bei jedem Satz, ob es um Menschen, Lärm oder Geld geht.
-        links:
-          - title: Lernlandkarte Englisch · Stadt und Land vergleichen
-            url: https://lernapps.net/apps/map/englisch/c/stadt-land-uk/
       - type: language-task
         id: stadt-form
         languages: { source: de, target: en }
@@ -128,18 +122,12 @@ blocks:
             info: Das erste as fehlt. Es heißt not as … as.
         explanation: "Cornwall ist ruhiger als London, also ist London nicht so ruhig wie Cornwall: not as quiet as."
         hint: Zwischen den beiden as steht das Adjektiv ohne Endung.
-        links:
-          - title: Lernlandkarte Englisch · Stadt und Land vergleichen
-            url: https://lernapps.net/apps/map/englisch/c/stadt-land-uk/
       - type: true-false
         id: stadt-fehler
         text: "Amir sagt: „The city is as busier as the countryside.“ Ist der Satz richtig gebaut?"
         answer: false
         hint: Überlege, ob zwischen as und as ein Adjektiv mit -er stehen darf.
         explanation: Zwischen as und as steht das Grundwort, also as busy as. busier gehört nur zu than.
-        links:
-          - title: Lernlandkarte Englisch · Stadt und Land vergleichen
-            url: https://lernapps.net/apps/map/englisch/c/stadt-land-uk/
       - type: language-task
         id: stadt-schreiben
         languages: { source: de, target: en }

@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Eine Liste mit Gerichten und Preisen ist eine Speisekarte. Der Zettel hat keine Preise.
         explanation: Ellie erkennt das Schild an seiner Länge und an seinem Inhalt. Drei Wörter, die sagen, was man tun soll, sind typisch für ein Schild.
-        links:
-          - title: Lernlandkarte Englisch · Alltagstexte verstehen
-            url: https://lernapps.net/apps/map/englisch/c/alltagstexte/
       - type: text
         text: "**Das kannst du danach:** Ich kann Alltagstexte wie Fahrpläne, Speisekarten, Flyer und Schilder erkennen und ihnen gezielt Informationen entnehmen. Die Zahlen und Preise brauchst du dafür schon."
   - type: section
@@ -89,9 +86,6 @@ blocks:
             right: Flyer
         explanation: Das kurze „No dogs, please.“ ist ein Schild. Die Uhrzeiten gehören zu einem Fahrplan, die Preise zu einer Speisekarte. Der Ort mit Tag und Uhrzeit steht auf einem Flyer.
         hint: Suche bei jedem Text das Merkmal, zum Beispiel Preise, Uhrzeiten oder einen Ort mit Tag.
-        links:
-          - title: Lernlandkarte Englisch · Alltagstexte verstehen
-            url: https://lernapps.net/apps/map/englisch/c/alltagstexte/
       - type: single-choice
         id: alltag-preis
         text: Peter hat Hunger. Schau auf die Speisekarte. Wie viel kostet die Suppe (soup)?
@@ -114,9 +108,6 @@ blocks:
             info: 4:50 ist eine Uhrzeit, kein Preis. Ein Preis hat das Zeichen £.
         explanation: Auf der Speisekarte steht die Suppe mit £4.50. Du musst die anderen Zeilen nicht lesen.
         hint: Suche zuerst das Wort soup und lies die Zahl daneben.
-        links:
-          - title: Lernlandkarte Englisch · Alltagstexte verstehen
-            url: https://lernapps.net/apps/map/englisch/c/alltagstexte/
       - type: language-task
         id: alltag-fahrplan
         languages: { source: de, target: en }
@@ -164,9 +155,6 @@ blocks:
             info: 4:30 ist die Uhrzeit. Danach fragt what time.
         explanation: Ein Flyer nennt Ort, Tag und Uhrzeit. where fragt nach dem Ort, hier Room 5.
         hint: Ein Flyer hat drei Informationen. Eine davon ist ein Ort.
-        links:
-          - title: Lernlandkarte Englisch · Alltagstexte verstehen
-            url: https://lernapps.net/apps/map/englisch/c/alltagstexte/
       - type: true-false
         id: alltag-closed
         text: "Schau auf das Schild. Peter sagt: „The shop closes at half past two.“ Stimmt der Satz?"
@@ -180,9 +168,6 @@ blocks:
         answer: false
         hint: Back heißt zurück. Überlege, ob der Laden jetzt offen oder zu ist.
         explanation: Closed heißt, dass der Laden jetzt zu ist, und nicht, dass er gleich schließt. Back at 2:30 sagt, dass er um 2:30 wieder da ist. Peter hat closed als Schließzeit gelesen.
-        links:
-          - title: Lernlandkarte Englisch · Alltagstexte verstehen
-            url: https://lernapps.net/apps/map/englisch/c/alltagstexte/
       - type: language-task
         id: alltag-schreiben
         languages: { source: de, target: en }

@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: Schottland heißt auf Englisch Scotland. Mr Hill sagt England.
         explanation: "Mr Hill sagt „Millbrook is in England“: Millbrook liegt in England."
-        links:
-          - title: Lernlandkarte Englisch · Die Teile des UK
-            url: https://lernapps.net/apps/map/englisch/c/britische-inseln/
       - type: text
         text: "**Das kannst du danach:** Du zeigst die Teile des Vereinigten Königreichs und ihre Hauptstädte auf der Karte. Du weißt, was UK, Great Britain und Ireland bedeuten."
   - type: section
@@ -94,9 +91,6 @@ blocks:
         distractors: [Dublin]
         explanation: London ist die Hauptstadt von England, Edinburgh von Scotland, Cardiff von Wales und Belfast von Northern Ireland. Dublin ist die Hauptstadt des Staates Ireland (Republic of Ireland) und liegt nicht im UK.
         hint: Die Hauptstädte stehen als Punkte auf der Karte. Eine Stadt passt zu keinem Teil des UK.
-        links:
-          - title: Lernlandkarte Englisch · Die Teile des UK
-            url: https://lernapps.net/apps/map/englisch/c/britische-inseln/
       - type: language-task
         id: inseln-karte
         languages: { source: de, target: en }
@@ -162,18 +156,12 @@ blocks:
             info: Die Insel im Westen heißt Ireland. Great Britain ist die große Insel im Osten.
         explanation: Das UK ist der Staat mit vier Teilen. Great Britain ist nur die große Insel mit England, Scotland und Wales. Northern Ireland gehört zum UK, liegt aber auf Ireland.
         hint: Zähle die Teile des UK und die Teile, die auf der großen Insel liegen.
-        links:
-          - title: Lernlandkarte Englisch · Die Teile des UK
-            url: https://lernapps.net/apps/map/englisch/c/britische-inseln/
       - type: true-false
         id: inseln-dublin
         text: "Ellie sagt: „Dublin is the capital of Northern Ireland.“ Stimmt der Satz?"
         answer: false
         hint: Überlege, auf welcher Insel Dublin liegt und zu welchem Gebiet es gehört.
         explanation: Dublin ist die Hauptstadt des Staates Ireland. Die Hauptstadt von Northern Ireland ist Belfast.
-        links:
-          - title: Lernlandkarte Englisch · Die Teile des UK
-            url: https://lernapps.net/apps/map/englisch/c/britische-inseln/
       - type: language-task
         id: inseln-schreiben
         languages: { source: de, target: en }

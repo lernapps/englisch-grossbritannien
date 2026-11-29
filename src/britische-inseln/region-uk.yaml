@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: "„Was“ heißt what. In Peters Frage steht where."
         explanation: "„Where is Cornwall?“ heißt „Wo liegt Cornwall?“."
-        links:
-          - title: Lernlandkarte Englisch · Eine Region vorstellen
-            url: https://lernapps.net/apps/map/englisch/c/region-uk/
       - type: text
         text: "**Das kannst du danach:** Du stellst eine Region vor. Du sagst, wo sie liegt, was man dort tun kann und wofür sie bekannt ist."
   - type: section
@@ -106,9 +103,6 @@ blocks:
             info: Wales ist ein eigener Teil des UK im Westen von Great Britain und kein Gebiet im Südwesten von England.
         explanation: Südwesten, Meer und Strand passen zu Cornwall.
         hint: Achte auf die Richtung und darauf, was die Familien dort machen.
-        links:
-          - title: Lernlandkarte Englisch · Eine Region vorstellen
-            url: https://lernapps.net/apps/map/englisch/c/region-uk/
       - type: matching
         id: region-bekannt
         text: Was kann man dort tun? Ordne zu.
@@ -121,9 +115,6 @@ blocks:
             right: You can hear Welsh.
         explanation: "In Cornwall liegt im Süden der English Channel. Der Lake District ist bekannt für Seen. In Wales hört man neben Englisch auch Welsh."
         hint: Denke an das, was nur zu einer Region passt, ein bestimmtes Meer, Seen und eine zweite Sprache.
-        links:
-          - title: Lernlandkarte Englisch · Eine Region vorstellen
-            url: https://lernapps.net/apps/map/englisch/c/region-uk/
       - type: language-task
         id: region-karte
         languages: { source: de, target: en }
@@ -169,9 +160,6 @@ blocks:
         items: [You, can, walk, by, the, sea]
         explanation: Nach You kommt can und danach das Verb ohne to. Der Rest des Satzes steht am Ende.
         hint: Nach can steht das Verb ohne to.
-        links:
-          - title: Lernlandkarte Englisch · Eine Region vorstellen
-            url: https://lernapps.net/apps/map/englisch/c/region-uk/
       - type: language-task
         id: region-schreiben
         languages: { source: de, target: en }

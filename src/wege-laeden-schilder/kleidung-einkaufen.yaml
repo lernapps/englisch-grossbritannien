@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: where heißt wo. Diese Frage fragt nach dem Ort, nicht nach dem Preis.
         explanation: How much is this cap? heißt Wie viel kostet diese Mütze? So fragst du nach dem Preis.
-        links:
-          - title: Lernlandkarte Englisch · Kleidung und Einkaufen
-            url: https://lernapps.net/apps/map/englisch/c/kleidung-einkaufen/
       - type: text
         text: "**Das kannst du danach:** Ich kann Kleidung benennen und beim Einkaufen nach Größe und Preis fragen."
   - type: section
@@ -93,9 +90,6 @@ blocks:
             info: eighty ist 80. Auf dem Preisschild steht £18, das ist eighteen.
         explanation: Die Hosen kosten £18. trousers ist die Mehrzahl, deshalb antwortet die Verkäuferin mit They're eighteen pounds.
         hint: Suche das Wort trousers und lies das Preisschild. Frage dich dann, ob trousers eine oder mehrere Sachen sind.
-        links:
-          - title: Lernlandkarte Englisch · Kleidung und Einkaufen
-            url: https://lernapps.net/apps/map/englisch/c/kleidung-einkaufen/
       - type: language-task
         id: kleid-is-are
         languages: { source: de, target: en }
@@ -132,9 +126,6 @@ blocks:
           - "Here you are. Thank you."
         explanation: Die Verkäuferin begrüßt Sophie zuerst und fragt, ob sie helfen kann. Dann fragt Sophie nach dem Preis, die Verkäuferin antwortet, und am Ende bezahlt Sophie und bedankt sich.
         hint: Ein Gespräch beginnt mit Hello. Die Antwort auf die Frage nach dem Preis steht direkt nach der Frage.
-        links:
-          - title: Lernlandkarte Englisch · Kleidung und Einkaufen
-            url: https://lernapps.net/apps/map/englisch/c/kleidung-einkaufen/
       - type: language-task
         id: kleid-tabelle
         languages: { source: de, target: en }

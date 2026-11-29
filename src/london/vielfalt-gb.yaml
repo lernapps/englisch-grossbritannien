@@ -30,9 +30,6 @@ blocks:
             correct: false
             info: besuchen heißt visit. moved to heißt, dass sie dort neu zu wohnen begannen.
         explanation: moved to heißt umgezogen nach. many years ago sagt, dass es vor vielen Jahren war.
-        links:
-          - title: Lernlandkarte Englisch · Menschen in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/vielfalt-gb/
       - type: text
         text: "**Das kannst du danach:** Du beschreibst, dass in Großbritannien Menschen mit vielen verschiedenen Herkünften und Sprachen zusammenleben. Du sagst, wo jemand wohnt und welche Sprachen er spricht, und du sprichst respektvoll."
   - type: section
@@ -79,18 +76,12 @@ blocks:
             correct: false
             info: In Großbritannien leben Menschen mit vielen verschiedenen Herkünften. Sie sind nicht alle gleich.
         explanation: Wohnort und Herkunft der Familie sind zwei verschiedene Fragen. live in sagt, wo jemand wohnt, come from sagt, woher jemand kommt.
-        links:
-          - title: Lernlandkarte Englisch · Menschen in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/vielfalt-gb/
       - type: true-false
         id: viel-sprachen
         text: "Ellie sagt: „In the UK, everybody speaks only English.“ Stimmt der Satz?"
         answer: false
         hint: Denke an Welsh, Scottish Gaelic und Irish. Es gibt noch mehr Sprachen.
         explanation: Englisch ist die meistgesprochene Sprache, aber nicht die einzige. Es gibt auch Welsh, Scottish Gaelic, Irish und viele Sprachen von Menschen, die in das Land gezogen sind.
-        links:
-          - title: Lernlandkarte Englisch · Menschen in Großbritannien
-            url: https://lernapps.net/apps/map/englisch/c/vielfalt-gb/
       - type: language-task
         id: viel-formen
         languages: { source: de, target: en }
